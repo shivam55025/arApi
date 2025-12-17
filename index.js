@@ -25,6 +25,7 @@ app.get('/api/getToken',(req,res)=>{
     const token = generateToken({ user: 'apiUser' });
     res.json({ token });
 })
+// app.use('/api',muatalFundrouter)
 app.use('/api',muatalFundrouter)
 
 const PORT = 6000 || process.env.PORT
